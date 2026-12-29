@@ -43,6 +43,9 @@ END
 				1.0.2q|1.0.2r|1.0.2s)
 					OEVER="4.3"
 					;;
+				1.1.1l)
+					OEVER="5.0"
+					;;
 				*)
 					OEVER="unknown"
 					;;
@@ -170,6 +173,6 @@ if [ $(basename $0) == "bash" -o $(basename $0) == "sh" -o $(basename $0) == "fe
 	opkg --force-reinstall install softcam-feed-universal >/dev/null 2>&1
 fi
 
-echo "    SoftCAM Feed Universal2 (secret feed) succesfully installed ...     "
+echo "    SoftCAM Feed Universal (secret feed) succesfully installed ...     "
 exit 0
 
